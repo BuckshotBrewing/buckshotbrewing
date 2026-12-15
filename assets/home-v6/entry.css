@@ -1,0 +1,20 @@
+/* One shared entry point for the pages containing product imagery. */
+#age-content[hidden], #entry [hidden], #entry:not([open]){display:none!important}
+#age-content:not([hidden]){display:contents}
+html:has(#entry[open]){overflow:hidden}
+#entry{position:fixed;inset:0;box-sizing:border-box;margin:auto;width:min(620px,92vw);max-height:92vh;max-height:92dvh;overflow:auto;overscroll-behavior:contain;text-align:center;background:#15241e;border:1px solid #e6d5ae50;color:#fbf4df;padding:clamp(32px,4.4vw,56px) clamp(22px,4vw,56px);font:normal 16px/1.55 "Avenir Next",Avenir,"Helvetica Neue",Arial,sans-serif}
+#entry::backdrop{background:linear-gradient(#070d09a8,#080f0bdb),url("lake.webp") center/cover}
+#entry img{display:block;margin:0 auto 1.3rem;width:44px;height:64px}
+#entry h2{font:400 clamp(2.15rem,4vw,3.4rem)/1.07 Anton,Impact,"Arial Narrow",sans-serif;letter-spacing:.01em;text-transform:uppercase;margin:0 0 .45em;color:#fbf4df}
+#entry p{margin:0;color:#efe9da;font-size:1.04rem}
+#entry .kicker{display:block;margin:0 0 1.15rem;text-transform:uppercase;font:700 .81rem/1.45 "Helvetica Neue",Arial,sans-serif;letter-spacing:.16em;color:#efbb69}
+#entry .kicker::before{display:none}
+#entry .actions{display:flex;justify-content:center;gap:14px;align-items:center;flex-wrap:wrap;margin:1.8rem auto 0}
+#entry .btn{display:inline-flex;justify-content:center;align-items:center;min-height:52px;min-width:106px;padding:0 1.45rem;border:1px solid #fcf3dda8;border-radius:0;text-decoration:none;font:700 .88rem/1.2 "Helvetica Neue",Arial,sans-serif;letter-spacing:.065em;text-transform:uppercase;color:#fbf4df;cursor:pointer}
+#entry .gold{background:#efbb69;color:#171911;border-color:#efbb69}
+#entry .btn:hover{background:#fff1d0;color:#151c17}
+#entry .btn:focus-visible{outline:3px solid white;outline-offset:4px}
+#entry .fine{color:#dccdb6;font-size:.87rem;margin-top:1.3rem}
+#entry .btn[disabled]{display:none}
+@media(max-width:365px){#entry .actions{gap:9px}#entry .btn{min-width:80px;padding:0 1rem}}
+@media(max-height:510px){#entry{padding:18px 20px}#entry img{display:none}#entry h2{font-size:1.85rem;margin-bottom:.32em}#entry .fine,#entry .actions{margin-top:.73rem}#entry .kicker{margin-bottom:.45rem}#entry .btn{min-height:44px}}
